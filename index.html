@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora — лендинг нового поколения</title>
+    <meta
+      name="description"
+      content="Современный лендинг для цифрового продукта: яркий hero, преимущества, тарифы и форма заявки."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow--one"></div>
+    <div class="page-glow page-glow--two"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="Aurora">
+        <span class="brand__mark"></span>
+        Aurora
+      </a>
+      <nav class="nav" aria-label="Главная навигация">
+        <a href="#features">Возможности</a>
+        <a href="#showcase">Демо</a>
+        <a href="#pricing">Тарифы</a>
+      </nav>
+      <a class="header-cta" href="#contact">Начать</a>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero__content">
+          <p class="eyebrow">Digital launch kit · 2026</p>
+          <h1>Запускайте идеи красиво, быстро и без скучной корпоративной серости.</h1>
+          <p class="hero__lead">
+            Aurora — готовый промо-лендинг для продукта, студии или стартапа:
+            выразительный первый экран, доверие, выгоды, тарифы и заявка.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#contact">Оставить заявку</a>
+            <a class="button button--ghost" href="#showcase">Смотреть демо</a>
+          </div>
+          <div class="hero__stats" aria-label="Ключевые показатели">
+            <div>
+              <strong>98%</strong>
+              <span>визуальной магии</span>
+            </div>
+            <div>
+              <strong>4.9/5</strong>
+              <span>первое впечатление</span>
+            </div>
+            <div>
+              <strong>24h</strong>
+              <span>до запуска</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Превью интерфейса">
+          <div class="hero-card__top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="hero-card__orb"></div>
+          <div class="hero-card__panel hero-card__panel--main">
+            <p>Launch score</p>
+            <strong>94</strong>
+            <span>Готово к релизу</span>
+          </div>
+          <div class="hero-card__panel hero-card__panel--side">
+            <span class="pulse"></span>
+            Live campaign
+          </div>
+          <div class="hero-card__bars">
+            <span style="--height: 62%"></span>
+            <span style="--height: 84%"></span>
+            <span style="--height: 45%"></span>
+            <span style="--height: 92%"></span>
+            <span style="--height: 70%"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="logo-cloud" aria-label="Партнеры">
+        <span>Orbit</span>
+        <span>Northline</span>
+        <span>Pixelbay</span>
+        <span>Monolith</span>
+        <span>Zenith</span>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section__intro">
+          <p class="eyebrow">Почему работает</p>
+          <h2>Лендинг цепляет за первые секунды и ведет к действию.</h2>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-card__icon">✦</span>
+            <h3>Сильный hero</h3>
+            <p>Крупная типографика, мягкие градиенты и понятный CTA — без визуального шума.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-card__icon">◈</span>
+            <h3>Адаптивность</h3>
+            <p>Секции аккуратно перестраиваются под мобильные экраны, планшеты и десктопы.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-card__icon">↗</span>
+            <h3>Конверсия</h3>
+            <p>Преимущества, социальное доказательство, тарифы и заявка собраны в один поток.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase" id="showcase">
+        <div class="showcase__visual">
+          <div class="phone">
+            <div class="phone__screen">
+              <span class="phone__tag">Aurora app</span>
+              <h3>Ваш запуск выглядит дорого.</h3>
+              <div class="phone__line"></div>
+              <div class="phone__line phone__line--short"></div>
+              <button>Preview</button>
+            </div>
+          </div>
+        </div>
+        <div class="showcase__content">
+          <p class="eyebrow">Демо-блок</p>
+          <h2>Дизайн с характером, который не надо объяснять на созвоне.</h2>
+          <p>
+            Темная премиальная палитра, стеклянные карточки, сияющие акценты и
+            плавные интеракции создают ощущение готового современного продукта.
+          </p>
+          <ul class="check-list">
+            <li>Чистая HTML/CSS/JS-структура без тяжелых зависимостей</li>
+            <li>Плавный скролл и интерактивная форма заявки</li>
+            <li>Семантическая верстка и базовая доступность</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="section__intro">
+          <p class="eyebrow">Тарифы</p>
+          <h2>Выберите темп запуска.</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Start</h3>
+            <p>Для идеи или MVP.</p>
+            <strong>$19</strong>
+            <a class="button button--ghost" href="#contact">Выбрать</a>
+          </article>
+          <article class="price-card price-card--featured">
+            <div class="badge">Популярно</div>
+            <h3>Pro</h3>
+            <p>Для продукта с амбициями.</p>
+            <strong>$49</strong>
+            <a class="button button--primary" href="#contact">Выбрать</a>
+          </article>
+          <article class="price-card">
+            <h3>Studio</h3>
+            <p>Для команды и запусков пачками.</p>
+            <strong>$99</strong>
+            <a class="button button--ghost" href="#contact">Выбрать</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="eyebrow">Финальный CTA</p>
+          <h2>Готовы выглядеть как продукт, которому уже верят?</h2>
+          <p>Оставьте email — и мы отправим прототип, структуру и следующий шаг.</p>
+        </div>
+        <form class="signup-form">
+          <label for="email">Email</label>
+          <div class="signup-form__row">
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <button class="button button--primary" type="submit">Получить</button>
+          </div>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Aurora Landing</span>
+      <a href="#hero">Наверх</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
